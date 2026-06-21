@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedGuide AI - Your Intelligent Medical Assistant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/static/styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'medical-blue': '#2563EB',
+                        'medical-blue-dark': '#1E40AF',
+                        'medical-green': '#10B981',
+                        'medical-green-dark': '#059669',
+                        'medical-gray': '#64748B',
+                        'medical-gray-light': '#F8FAFC',
+                        'medical-gray-dark': '#1E293B'
+                    },
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        };
+    </script>
+</head>
+<body class="font-inter bg-medical-gray-light">
+
+    <div class="min-h-screen">
+        <nav class="bg-white shadow-sm border-b border-gray-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center h-16">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0 flex items-center">
+                            <i class="fas fa-user-md text-medical-blue text-2xl mr-3"></i>
+                            <span class="text-xl font-semibold text-medical-gray-dark">MedGuide AI</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <a href="login.html" class="text-medical-gray hover:text-medical-blue transition-colors duration-200 px-3 py-2">
+                            Sign In
+                        </a>
+                        <a href="signup.html" class="bg-medical-blue hover:bg-medical-blue-dark text-white px-6 py-2 rounded-lg transition-colors duration-200">
+                            Get Started
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <section class="relative bg-gradient-to-br from-medical-blue to-medical-blue-dark min-h-[calc(100vh-4rem)] flex items-center">
+            <div class="absolute inset-0 bg-black opacity-20"></div>
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div class="text-white">
+                        <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6">
+                            Your AI-Powered
+                            <span class="text-medical-green">Medical Assistant</span>
+                        </h1>
+                        <p class="text-xl mb-8 text-blue-100">
+                            Get instant medical guidance through text, voice, and image analysis. Professional AI assistance for your health questions, available 24/7.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4">
+                            <a href="signup.html" class="bg-medical-green hover:bg-medical-green-dark text-white px-8 py-4 rounded-xl font-semibold transition-all duration-200 transform hover:scale-105 text-center">
+                                Start Free Consultation
+                            </a>
+                            <a href="#features-section" class="border-2 border-white text-white hover:bg-white hover:text-medical-blue px-8 py-4 rounded-xl font-semibold transition-all duration-200 text-center">
+                                Learn More
+                            </a>
+                        </div>
+                    </div>
+                    <div class="hidden lg:block">
+                        <div id="hero-card" class="bg-white rounded-2xl shadow-2xl p-8 backdrop-blur-sm bg-opacity-95">
+                            <div class="space-y-6">
+                                <div class="flex items-center space-x-3">
+                                    <i class="fas fa-robot text-medical-blue text-2xl"></i>
+                                    <span class="text-medical-gray-dark font-semibold">AI Medical Assistant</span>
+                                </div>
+                                <div class="space-y-4">
+                                    <div class="bg-gray-50 rounded-lg p-4">
+                                        <p class="text-sm text-medical-gray">Patient: "I have a persistent cough for 3 days..."</p>
+                                    </div>
+                                    <div class="bg-medical-blue bg-opacity-10 rounded-lg p-4">
+                                        <p class="text-sm text-medical-blue">AI: "Based on your symptoms, here are some recommendations..."</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between text-sm text-medical-gray">
+                                    <span><i class="fas fa-microphone mr-2"></i>Voice Input</span>
+                                    <span><i class="fas fa-image mr-2"></i>Image Analysis</span>
+                                    <span><i class="fas fa-shield-alt mr-2"></i>Secure</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id = "features-section" class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-medical-gray-dark mb-4">
+                        Comprehensive Medical AI Features
+                    </h2>
+                    <p class="text-lg text-medical-gray max-w-3xl mx-auto">
+                        Advanced AI capabilities designed to provide preliminary health assessments and guide you toward appropriate medical care.
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-blue-50 p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-shadow duration-300">
+                        <div class="w-16 h-16 bg-blue-100 rounded-xl flex items-center justify-center mb-6">
+                            <i class="fas fa-comments text-medical-blue text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-medical-gray-dark mb-4">Intelligent Text Chat</h3>
+                        <p class="text-medical-gray mb-4">Ask health-related questions and receive AI-powered responses through advanced medical knowledge databases.</p>
+                         <ul class="text-sm text-gray-500 space-y-1 list-disc list-inside">
+                            <li>Symptom assessment</li>
+                            <li>Medication information</li>
+                            <li>Health recommendations</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-green-50 p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-shadow duration-300">
+                        <div class="w-16 h-16 bg-green-100 rounded-xl flex items-center justify-center mb-6">
+                            <i class="fas fa-microphone text-medical-green text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-medical-gray-dark mb-4">Voice Interaction</h3>
+                        <p class="text-medical-gray mb-4">Speak your health concerns and hear AI responses through advanced speech recognition and synthesis.</p>
+                        <ul class="text-sm text-gray-500 space-y-1 list-disc list-inside">
+                            <li>Hands-free interaction</li>
+                            <li>Natural speech processing</li>
+                            <li>Audio response playback</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-purple-50 p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-shadow duration-300">
+                        <div class="w-16 h-16 bg-purple-100 rounded-xl flex items-center justify-center mb-6">
+                            <i class="fas fa-image text-medical-purple text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-medical-gray-dark mb-4">Medical Image Analysis</h3>
+                        <p class="text-medical-gray mb-4">Upload medical images for AI-assisted analysis and preliminary diagnostic insights.</p>
+                         <ul class="text-sm text-gray-500 space-y-1 list-disc list-inside">
+                            <li>X-ray interpretation</li>
+                            <li>Skin condition analysis</li>
+                            <li>Report generation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer class="bg-medical-gray-dark">
+            <div class="max-w-7xl mx-auto py-6 px-4 sm:px-6 lg:px-8">
+                <p class="text-center text-gray-400 text-sm">
+                    Copyright © 2025 Medguide AI. All rights reserved.
+                </p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

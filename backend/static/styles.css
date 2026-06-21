@@ -1,0 +1,128 @@
+/* Minimal custom on top of Tailwind */
+.fade-in { opacity: 0; transform: translateY(6px); transition: all .2s ease; }
+.fade-in.show { opacity: 1; transform: translateY(0); }
+
+
+@keyframes fade-in-down {
+        from { opacity: 0; transform: translateY(-20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+@keyframes fade-out-up {
+        from { opacity: 1; transform: translateY(0); }
+        to { opacity: 0; transform: translateY(-20px); }
+    }
+.fade-in-down { animation: fade-in-down 0.3s ease-out forwards; } 
+.fade-out-up { animation: fade-out-up 0.3s ease-in forwards; }
+
+
+/* Minimal custom on top of Tailwind */
+.fade-in { 
+    opacity: 0; 
+    transform: translateY(10px); 
+    transition: opacity 0.3s ease-out, transform 0.3s ease-out; 
+}
+
+.fade-in.show { 
+    opacity: 1; 
+    transform: translateY(0); 
+}
+
+/* A simple animation for the chat bubbles */
+@keyframes bubble-pop {
+    0% { transform: scale(0.9); opacity: 0; }
+    80% { transform: scale(1.02); opacity: 1; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+#chat .fade-in {
+    animation: bubble-pop 0.4s ease-out forwards;
+}
+
+.chat-message { 
+    animation: fadeInUp 0.3s ease-out; 
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in { 
+    opacity: 0; 
+    transform: translateY(10px); 
+    transition: opacity 0.3s ease-out, transform 0.3s ease-out; 
+}
+
+.fade-in.show { 
+    opacity: 1; 
+    transform: translateY(0); 
+}
+
+/* Add these styles to the end of your styles.css file */
+
+.ai-bubble p {
+    margin-bottom: 0.75rem; /* 12px */
+    color: #334155; /* medical-gray-700 */
+}
+
+.ai-bubble ul {
+    list-style-type: disc;
+    padding-left: 1.25rem; /* 20px */
+    margin-bottom: 0.75rem;
+    color: #475569; /* medical-gray-600 */
+}
+
+.ai-bubble li {
+    margin-bottom: 0.25rem; /* 4px */
+}
+
+.ai-bubble strong {
+    font-weight: 600;
+    color: #1e293b; /* medical-gray-800 */
+}
+
+/* Remove margin from the last paragraph in the bubble */
+.ai-bubble p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* Add this code to the end of your styles.css file */
+
+/* 1. Define the "slow jump" animation */
+@keyframes slow-jump {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* 2. Apply the animation on hover */
+#hero-card:hover {
+  animation: slow-jump 2s ease-in-out infinite;
+}
+
+
+/* Add this new animation code to the end of your styles.css */
+
+/* This defines the "slow jump" animation */
+@keyframes slow-jump {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px); /* This controls how high it jumps */
+  }
+}
+
+/* This makes the #hero-card animate forever */
+#hero-card {
+  animation: slow-jump 1.5s ease-in-out infinite;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+

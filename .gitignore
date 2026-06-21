@@ -1,0 +1,45 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+*.env
+
+# IDE files
+.vscode/
+.idea/
+
+# Uploaded runtime files
+backend/static/uploads/*
+!backend/static/uploads/.gitkeep
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# Model weights / heavy ML files
+*.pt
+*.pth
+*.h5
+*.onnx
+*.pkl
+
+# Reports with personal or academic identifiers
+*CSE412_AI_Project_Report.pdf
+*Project_Report.pdf
